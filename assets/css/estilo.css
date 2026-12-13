@@ -84,3 +84,19 @@ nav a.activo {
   nav { display: none; }
   .hero-contenido { padding: 0 24px; }
 }
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  text-decoration: none;
+}
+.logo-texto {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 26px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #1f3a8a;
+}
