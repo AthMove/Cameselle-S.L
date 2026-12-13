@@ -1,0 +1,20 @@
+.servicios-lista {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  padding: 60px 6%;
+}
+.servicio {
+  background: var(--blanco);
+  border-radius: 12px;
+  padding: 28px;
+  border-left: 6px solid var(--morado);
+}
+.servicio h2 { font-size: 1.4rem; margin-bottom: 10px; }
+.servicio ul { padding-left: 20px; color: var(--gris); }
+.pagina-titulo { padding: 60px 6% 0; }
+.pagina-titulo h1 { font-size: 2.2rem; }
+.pagina-titulo p { color: var(--gris); margin-top: 8px; max-width: 640px; }
+@media (max-width: 760px) {
+  .servicios-lista { grid-template-columns: 1fr; }
+}
