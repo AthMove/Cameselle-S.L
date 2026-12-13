@@ -14,12 +14,19 @@ body {
   background: #fff;
   border-bottom: 1px solid #eee;
 }
+
+/* Logo (imagen) */
 .logo {
-  font-size: 26px;
-  font-weight: 700;
-  color: #1b3a4b;
+  display: flex;
+  align-items: center;
   text-decoration: none;
 }
+.logo-img {
+  height: 50px;
+  width: auto;
+  display: block;
+}
+
 nav { display: flex; gap: 28px; }
 nav a {
   color: #4a5b66;
@@ -31,8 +38,10 @@ nav a.activo {
   color: #1b3a4b;
   border-bottom: 3px solid #1b3a4b;
 }
+
+/* Botón "Solicitar presupuesto" en azul */
 .btn-verde {
-  background: #6bb77b;
+  background: #1f3a8a;
   color: #fff;
   text-decoration: none;
   padding: 12px 24px;
@@ -44,19 +53,28 @@ nav a.activo {
 .hero {
   position: relative;
   min-height: 85vh;
-  background-size: cover;
-  background-position: center;
   display: flex;
   align-items: center;
+  overflow: hidden;
 }
-.hero::before {          /* capa azul semitransparente */
+.hero-foto {               /* foto de fondo */
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.hero::before {            /* capa azul semitransparente */
   content: "";
   position: absolute;
   inset: 0;
   background: rgba(27, 58, 75, 0.65);
+  z-index: 1;
 }
 .hero-contenido {
   position: relative;
+  z-index: 2;
   padding: 0 60px;
   max-width: 720px;
   color: #fff;
@@ -83,19 +101,4 @@ nav a.activo {
   .cabecera { flex-wrap: wrap; gap: 12px; padding: 14px 20px; }
   nav { display: none; }
   .hero-contenido { padding: 0 24px; }
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-top: 10px;
-  text-decoration: none;
-}
-.logo-texto {
-  font-family: "Michroma", "Eurostile", sans-serif;
-  font-size: 22px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: #1f3a8a;
 }
