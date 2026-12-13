@@ -3,40 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Transportes Cameselle, S.L.</title>
+  <title>Cameselle S.L. | Transporte por carretera</title>
   <link rel="stylesheet" href="assets/css/estilo.css">
 </head>
 <body>
 
-<header>
-  <a class="logo" href="index.html">
-    <img src="assets/img/logo-cameselle.png" alt="Transportes Cameselle" height="52">
-  </a>
-  <nav>
-    <a href="index.html">Inicio</a>
-    <a href="servicios.html">Servicios</a>
-    <a href="flota.html">Flota</a>
-    <a href="calidad.html">Calidad</a>
-    <a href="privacidad.html">Privacidad</a>
-  </nav>
-</header>
+  <header class="cabecera">
+    <a href="index.html" class="logo">
+      <img src="assets/img/logo.png" alt="Cameselle S.L." class="logo-img">
+    </a>
+    <nav>
+      <a href="index.html" class="activo">Transporte por carretera</a>
+      <a href="flota.html">Flota</a>
+      <a href="calidad.html">Calidad</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="#contacto">Contáctenos</a>
+    </nav>
+    <a href="#contacto" class="btn-verde">Solicitar presupuesto</a>
+  </header>
 
-<section class="hero">
-  <div class="hero-texto">
-    <p class="kicker">Transporte refrigerado</p>
-    <h1>Transporte refrigerado con control de temperatura en cada trayecto</h1>
-    <a class="boton" href="servicios.html">Ver servicios</a>
-  </div>
-  <img src="assets/img/camion.png" alt="Camión refrigerado de Transportes Cameselle" class="camion">
-</section>
+  <section class="hero">
+    <img src="assets/img/camion.png?v=5" alt="Camión Cameselle" class="hero-foto">
+    <div class="hero-contenido">
+      <h1>Servicios de transporte por carretera</h1>
+      <a href="#contacto" class="btn-blanco">Solicitar presupuesto</a>
+    </div>
+  </section>
 
-<footer>
-  <p>© Transportes Cameselle, S.L.</p>
-  <div class="pie-enlaces">
-    <a href="aviso-legal.html">Aviso legal</a>
-    <a href="privacidad.html">Política de privacidad</a>
-  </div>
-</footer>
+  .cabecera { align-items: flex-start; }
+.logo { margin-top: 10px; }
+.logo-img { height: 50px; display: block; }
+.hero-foto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.hero-contenido { z-index: 1; }
 
 </body>
 </html>
