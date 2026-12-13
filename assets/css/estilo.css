@@ -93,10 +93,9 @@ nav a.activo {
   text-decoration: none;
 }
 .logo-texto {
-  font-family: "Helvetica Neue", Arial, sans-serif;
-  font-weight: 800;
-  font-size: 26px;
-  letter-spacing: 1px;
+  font-family: "Michroma", "Eurostile", sans-serif;
+  font-size: 22px;
+  letter-spacing: 2px;
   text-transform: uppercase;
   color: #1f3a8a;
 }
