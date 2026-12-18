@@ -602,3 +602,38 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
   .form-presupuesto { padding: 24px; }
   .sello { display: none; }   /* en el móvil ya lo dice la etiqueta "100 años de confianza" */
 }
+
+/* ---------- Iconos de sectores ---------- */
+.icono-sector { width: 56px; height: 56px; color: var(--azul); display: block; margin-bottom: 18px; }
+
+/* ---------- Más contraste en cuadros y campos ---------- */
+.contacto-dato, .form-presupuesto {
+  border: 1px solid #c9d3e3;
+  box-shadow: 0 4px 18px rgba(13, 31, 79, 0.10);
+}
+.contacto-dato { border-top: 4px solid var(--azul); }
+.campos label { color: var(--marino); }
+.campos input, .campos select, .campos textarea {
+  background: #f4f7fb;
+  border: 1.5px solid #9fb0c9;
+}
+.campos input::placeholder, .campos textarea::placeholder { color: #7a879c; }
+.campos input:focus, .campos select:focus, .campos textarea:focus { background: #fff; }
+
+/* ---------- Correo en una sola línea ---------- */
+.contacto-grid { grid-template-columns: 1fr 1fr 1.7fr 1.3fr; }
+.contacto-dato a[href^="mailto"] { white-space: nowrap; overflow-wrap: normal; font-size: 16px; }
+@media (max-width: 1000px) {
+  .contacto-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .contacto-dato:has(a[href^="mailto"]) { grid-column: 1 / -1; order: 5; }
+}
+@media (max-width: 760px) {
+  .contacto-grid { grid-template-columns: 1fr; }
+  .contacto-dato { padding: 22px; }
+  .contacto-dato a[href^="mailto"] { font-size: clamp(13px, 3.9vw, 16px); }
+}
+
+/* ---------- Iconos de las cifras ---------- */
+.icono-cifra { width: 46px; height: 46px; color: #8fb0f0; display: block; margin-bottom: 14px; }
+@media (max-width: 760px) { .icono-cifra { width: 32px; height: 32px; margin-bottom: 10px; } }
+.cifra strong { white-space: nowrap; }
