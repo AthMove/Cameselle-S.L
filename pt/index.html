@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Transportes Cameselle S.L. | Transporte de temperatura controlada desde 1926</title>
   <meta name="description" content="Empresa familiar de O Grove (Espanha) com 100 anos de história, especializada no transporte de mercadorias de temperatura controlada com frota própria, em toda a Espanha e a nível internacional.">
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Transportes Cameselle">
+  <meta property="og:title" content="Transportes Cameselle S.L. | Transporte de temperatura controlada desde 1926">
+  <meta property="og:description" content="Empresa familiar de O Grove (Espanha) com 100 anos de história, especializada no transporte de mercadorias de temperatura controlada com frota própria, em toda a Espanha e a nível internacional.">
+  <meta property="og:image" content="https://www.transportescameselle.com/assets/img/og-cameselle.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../assets/css/estilo.css">
 </head>
 <body>
@@ -30,6 +38,12 @@
 
   <section class="hero">
     <img src="../assets/img/hero-flota.jpg" alt="Frota de camiões da Transportes Cameselle" class="hero-foto">
+    <div class="sello" aria-label="Centenário 1926–2026">
+      <span class="sello-anos">1926 · 2026</span>
+      <strong>100</strong>
+      <span class="sello-texto">anos</span>
+      <span class="sello-anos">Centenário</span>
+    </div>
     <div class="contenedor">
       <span class="hero-etiqueta">100 anos de confiança · Desde 1926</span>
       <h1>Transporte de temperatura controlada</h1>
@@ -137,7 +151,30 @@
         <div class="contacto-dato"><h3>Email</h3><a href="mailto:cameselle@transportescameselle.com">cameselle@transportescameselle.com</a></div>
         <div class="contacto-dato"><h3>Morada</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+de+Portugal+41+36980+O+Grove" target="_blank" rel="noopener">Avenida de Portugal, 41<br>36980 O Grove</a></div>
       </div>
-      <a href="mailto:cameselle@transportescameselle.com?subject=Pedido%20de%20or%C3%A7amento" class="btn btn-azul">Pedir orçamento por email</a>
+      <form class="form-presupuesto" id="form-presupuesto" data-asunto="Pedido de orçamento">
+        <h3>Pedir orçamento</h3>
+        <div class="campos">
+          <label>Nome<input id="f-nombre" name="nombre" required autocomplete="name"></label>
+          <label>Empresa<input id="f-empresa" name="empresa" autocomplete="organization"></label>
+          <label>Telefone<input id="f-telefono" name="telefono" type="tel" required autocomplete="tel"></label>
+          <label>Email<input id="f-email" name="email" type="email" autocomplete="email"></label>
+          <label>Origem<input id="f-origen" name="origen" required></label>
+          <label>Destino<input id="f-destino" name="destino" required></label>
+          <label>Tipo de mercadoria<select id="f-mercancia" name="mercancia">
+            <option>Peixe e marisco</option><option>Fruta e legumes</option><option>Alimentação</option><option>Congelados</option><option>Farmacêutico</option><option>Outros</option>
+          </select></label>
+          <label>Temperatura<input id="f-temperatura" name="temperatura" placeholder="Ex.: 0 a 4 °C"></label>
+          <label>Frequência<select id="f-frecuencia" name="frecuencia">
+            <option>Envio pontual</option><option>Semanal</option><option>Diária</option><option>Outra</option>
+          </select></label>
+          <label class="ancho">Comentários<textarea id="f-mensaje" name="mensaje" rows="4" placeholder="Paletes, peso, datas…"></textarea></label>
+        </div>
+        <div class="botones">
+          <button type="submit" class="btn btn-azul" data-via="correo">Enviar por email</button>
+          <button type="submit" class="btn btn-whatsapp" data-via="whatsapp">Enviar por WhatsApp</button>
+        </div>
+        <p class="nota-form">Ao enviar, abre-se o seu email ou WhatsApp com os dados já preenchidos.</p>
+      </form>
     </div>
   </section>
 
@@ -182,6 +219,28 @@
       const mirar = () => cab.classList.toggle("solida", window.scrollY > 40);
       window.addEventListener("scroll", mirar, { passive: true });
       mirar();
+    }
+  </script>
+  <script>
+    // Formulario de presupuesto: prepara un correo o un mensaje de WhatsApp con los datos
+    {
+      const form = document.getElementById("form-presupuesto");
+      let via = "correo";
+      form.querySelectorAll("button[data-via]").forEach(b => b.addEventListener("click", () => { via = b.dataset.via; }));
+      form.addEventListener("submit", e => {
+        e.preventDefault();
+        const lineas = [...form.querySelectorAll("label")].map(l => {
+          const campo = l.querySelector("input,select,textarea");
+          const nombre = l.firstChild.textContent.trim();
+          return campo.value.trim() ? nombre + ": " + campo.value.trim() : null;
+        }).filter(Boolean);
+        const texto = lineas.join("\n");
+        const asunto = form.dataset.asunto;
+        const url = via === "whatsapp"
+          ? "https://wa.me/34610424145?text=" + encodeURIComponent(asunto + "\n\n" + texto)
+          : "mailto:cameselle@transportescameselle.com?subject=" + encodeURIComponent(asunto) + "&body=" + encodeURIComponent(texto);
+        window.open(url, "_blank") || (location.href = url);
+      });
     }
   </script>
 </body>

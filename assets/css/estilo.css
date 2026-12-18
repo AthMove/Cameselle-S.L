@@ -18,7 +18,7 @@
   --titulos: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
 }
 
-html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+html { scroll-behavior: smooth; scroll-padding-top: 110px; }
 
 body {
   font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
@@ -73,9 +73,9 @@ h1, h2, h3 { font-family: var(--titulos); line-height: 1.08; letter-spacing: -0.
   align-items: center;
   justify-content: space-between;
   gap: 28px;
-  height: 84px;
+  height: 104px;
 }
-.logo-img { height: 52px; width: auto; }
+.logo-img { height: 76px; width: auto; }
 
 nav { display: flex; gap: 30px; }
 nav a {
@@ -456,7 +456,7 @@ footer { background: var(--marino); color: #c5d3ea; font-size: 15px; }
   body { font-size: 16px; }
   .contenedor { padding: 0 20px; }
   .cabecera .contenedor { height: auto; flex-wrap: wrap; gap: 8px; padding-top: 12px; padding-bottom: 10px; }
-  .logo-img { height: 42px; }
+  .logo-img { height: 54px; }
   nav {
     width: 100%;
     gap: 20px;
@@ -522,4 +522,83 @@ footer { background: var(--marino); color: #c5d3ea; font-size: 15px; }
 @media (max-width: 760px) {
   .cabecera .contenedor { position: relative; }
   .idiomas { position: absolute; right: 20px; top: 18px; }
+}
+
+/* ---------- Sello del centenario (portada) ---------- */
+.sello {
+  position: absolute;
+  z-index: 2;
+  right: max(40px, calc((100% - 1240px) / 2 + 40px));
+  bottom: 96px;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,.85);
+  outline: 1px solid rgba(255,255,255,.4);
+  outline-offset: 6px;
+  background: rgba(13,31,79,.55);
+  backdrop-filter: blur(4px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+.sello strong {
+  font-family: var(--titulos);
+  font-size: 64px;
+  font-weight: 800;
+  line-height: .95;
+}
+.sello-texto { font-family: var(--titulos); font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+.sello-anos { font-size: 13px; font-weight: 600; color: #c5d3ea; }
+
+/* ---------- Formulario de presupuesto ---------- */
+.form-presupuesto {
+  margin-top: 40px;
+  background: #fff;
+  border-radius: 6px;
+  padding: 36px;
+}
+.form-presupuesto h3 { font-size: 26px; font-weight: 700; margin-bottom: 22px; }
+.campos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px 20px;
+  margin-bottom: 24px;
+}
+.campos label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: var(--gris); }
+.campos .ancho { grid-column: 1 / -1; }
+.campos input, .campos select, .campos textarea {
+  font: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--marino);
+  border: 1px solid var(--borde);
+  border-radius: 4px;
+  padding: 12px 14px;
+  background: #fff;
+  min-height: 48px;
+}
+.campos input:focus, .campos select:focus, .campos textarea:focus {
+  outline: 2px solid var(--azul);
+  outline-offset: 1px;
+  border-color: var(--azul);
+}
+button.btn { border: 0; cursor: pointer; font-family: inherit; }
+.btn-whatsapp { background: #25d366; color: #fff; }
+.btn-whatsapp:hover { background: #1ebe5a; }
+.nota-form { font-size: 14px; color: var(--gris); margin-top: 14px; }
+.contacto .form-presupuesto .btn { margin-top: 0; }
+
+@media (max-width: 1000px) {
+  .campos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sello { width: 150px; height: 150px; }
+  .sello strong { font-size: 48px; }
+}
+@media (max-width: 760px) {
+  .campos { grid-template-columns: 1fr; }
+  .form-presupuesto { padding: 24px; }
+  .sello { display: none; }   /* en el móvil ya lo dice la etiqueta "100 años de confianza" */
 }
