@@ -1,56 +1,28 @@
 # Cameselle-S.L
-Empresa de transporte por carretera
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aviso legal | Transportes Cameselle</title>
-  <link rel="stylesheet" href="assets/css/estilo.css">
-</head>
-<body>
 
-  <header>
-    <a class="logo" href="index.html" style="color:inherit;text-decoration:none">CAMESELLE <span>TC</span></a>
-    <nav>
-      <a href="servicios.html">Servicios</a>
-      <a href="flota.html">Flota</a>
-      <a href="index.html#contacto">Contacto</a>
-    </nav>
-  </header>
+Web de Transportes Cameselle S.L. (O Grove, desde 1926): transporte de mercancías a temperatura controlada con flota propia, nacional e internacional.
 
-  <section class="pagina-titulo">
-    <h1>Aviso legal</h1>
-  </section>
+## Estructura
 
-  <section class="servicios-lista" style="grid-template-columns:1fr">
-    <article class="servicio">
-      <h2>1. Datos identificativos</h2>
-      <p>[Texto del documento: sección 1]</p>
+```
+assets/
+  css/estilo.css          Estilos comunes de todas las páginas
+  img/camion.png          Foto de la portada
+  img/logo_cameselle.png  Logo de la cabecera
+  img/*.jpg               Fotos (dosier y fotos nuevas; hero-flota.jpg es la portada)
+index.html                Portada, cifras y sección de contacto (#contacto)
+nosotros.html             Presentación, misión, valores e historia (4 generaciones)
+servicios.html            Servicios
+flota.html                Flota
+calidad.html              Calidad y seguridad alimentaria
+aviso-legal.html          Aviso legal
+privacidad.html           Política de privacidad
+trabaja.html              Trabaja con nosotros (empleo)
+en/                       Versión en inglés (mismas páginas, sin las legales)
+pt/                       Versión en portugués (mismas páginas, sin las legales)
+```
 
-      <h2>2. Propiedad intelectual</h2>
-      <p>[Texto del documento: sección 2]</p>
+## Pendiente
 
-      <h2>3. Responsabilidad</h2>
-      <p>[Texto del documento: sección 3]</p>
-
-      <h2>4. Enlaces</h2>
-      <p>[Texto del documento: sección 4]</p>
-
-      <h2>5. Legislación aplicable</h2>
-      <p>[Texto del documento: sección 5]</p>
-    </article>
-  </section>
-
-  <div class="franjas"></div>
-
-  <footer>
-    Transportes Cameselle S.L. · Avenida de Rosalía de Castro, 26, O Grove · +34 986 730 280
-    <div class="pie-enlaces">
-      <a href="aviso-legal.html">Aviso legal</a>
-      <a href="privacidad.html">Política de privacidad</a>
-    </div>
-  </footer>
-
-</body>
-</html>
+Los textos entre corchetes y resaltados en amarillo (clase `pendiente`) son datos que faltan por rellenar.
+Cuando se rellene un dato, quitar el `<span class="pendiente">[...]</span>` y dejar solo el texto.
