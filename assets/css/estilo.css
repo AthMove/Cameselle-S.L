@@ -664,3 +664,33 @@ html { scroll-behavior: smooth; }
   .etapa::before { top: 6px; left: -30px; }
   .foto-ancha { margin: 40px 0; }
 }
+.contacto-dato a + a { display: block; margin-top: 4px; }
+.contacto-dato a { display: block; }
+
+/* ---------- 200 camiones como operador logístico ---------- */
+.cifras-grid.n7 { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 20px; }
+.destacado { font-size: 19px; color: var(--marino); border-left: 4px solid var(--azul); background: #eef3fb; padding: 16px 20px; border-radius: 0 6px 6px 0; margin: -8px 0 36px; max-width: 760px; }
+.destacado strong { color: var(--azul); }
+@media (max-width: 1200px) { .cifras-grid.n7 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .cifras-grid.n7 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cifras-grid.n7 .cifra:last-child { grid-column: 1 / -1; }
+  .destacado { font-size: 17px; }
+}
+.cifras-grid.n7 .cifra strong { font-size: 36px; }
+@media (max-width: 1200px) { .cifras-grid.n7 .cifra strong { font-size: 40px; } }
+
+/* ---------- Presupuesto plegable ---------- */
+.desplegable { margin-top: 40px; background: #fff; border: 1px solid #c9d3e3; border-radius: 6px; box-shadow: 0 4px 18px rgba(13, 31, 79, 0.10); }
+.desplegable summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 26px 36px; font-family: var(--titulos); font-size: 26px; font-weight: 700; color: var(--marino); }
+.desplegable summary::-webkit-details-marker { display: none; }
+.desplegable summary i { flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--azul); position: relative; transition: transform .25s; }
+.desplegable summary i::before, .desplegable summary i::after { content: ""; position: absolute; left: 50%; top: 50%; width: 18px; height: 3px; background: #fff; border-radius: 2px; transform: translate(-50%, -50%); }
+.desplegable summary i::after { transform: translate(-50%, -50%) rotate(90deg); }
+.desplegable[open] summary i { transform: rotate(45deg); }
+.desplegable summary:hover i { background: var(--marino); }
+.desplegable .form-presupuesto { margin: 0; border: 0; box-shadow: none; padding: 0 36px 36px; background: transparent; }
+@media (max-width: 760px) {
+  .desplegable summary { padding: 20px 24px; font-size: 21px; }
+  .desplegable .form-presupuesto { padding: 0 24px 24px; }
+}
