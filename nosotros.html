@@ -44,6 +44,15 @@
     </div>
   </section>
 
+  <nav class="subnav" aria-label="En esta página">
+    <div class="contenedor">
+      <a href="#presentacion">Presentación</a>
+      <a href="#valores">Misión y valores</a>
+      <a href="#historia">Historia</a>
+      <a href="#comunidad">Comunidad</a>
+    </div>
+  </nav>
+
   <section class="seccion">
     <div class="contenedor">
       <div class="bloque-foto">
@@ -51,7 +60,7 @@
           <img src="assets/img/man-rias-baixas.jpg" alt="Tractora MAN de Cameselle" loading="lazy">
         </figure>
         <div>
-          <span class="antetitulo">Presentación</span>
+          <span class="antetitulo" id="presentacion">Presentación</span>
           <h2>Gracias a quienes hacen posible cada ruta</h2>
           <p>Hace un siglo, un camión y mucha determinación dieron origen a Cameselle. Lo que hoy somos se debe a las personas que han hecho posible cada ruta: los conductores que cuidan cada carga en la carretera, el equipo que planifica y coordina cada servicio, y todos los que, día a día, hacen que la temperatura se mantenga justo donde debe.</p>
           <p>Gracias a ellos seguimos en ruta, por toda España y más allá de nuestras fronteras. Gracias también a quienes confían en nosotros.</p>
@@ -63,7 +72,7 @@
 
   <section class="seccion clara">
     <div class="contenedor">
-      <span class="antetitulo">Misión y valores</span>
+      <span class="antetitulo" id="valores">Misión y valores</span>
       <h2>Transportar con cercanía y cuidado</h2>
       <p class="intro">Nuestra misión es transportar mercancías de temperatura controlada manteniendo una relación directa con cada cliente.</p>
     <div class="servicios-lista">
@@ -87,16 +96,16 @@
     </div>
   </section>
 
-  <section class="seccion">
+  <section class="seccion" id="historia">
     <div class="contenedor">
-      <span class="antetitulo">Nuestra historia</span>
+      <span class="antetitulo">Historia</span>
       <h2>Cien años, cuatro generaciones</h2>
       <p class="intro">Una etapa por cada generación que ha llevado el volante de Cameselle.</p>
       <div class="linea-tiempo">
-        <div class="etapa"><small>Primera generación</small><strong>1926 – 1936</strong><b>Hilario</b><p>Fundó la empresa con un camión y mucho esfuerzo.</p></div>
-        <div class="etapa"><small>Segunda generación</small><strong>1956 – 1989</strong><b>Enrique</b><p>El hijo mayor, que reconstruyó la empresa desde cero.</p></div>
-        <div class="etapa"><small>Tercera generación</small><strong>1989 – 2011</strong><b>Alberto, Quilis y María del Carmen</b><p>Los años del gran crecimiento.</p></div>
-        <div class="etapa"><small>Cuarta generación</small><strong>2011 – hoy</strong><b>Alberto, Hilario y primos</b><p>Nueva base, camiones nuevos y flota en ampliación.</p></div>
+        <a class="etapa" href="#generacion-1"><small>Primera generación</small><strong>1926 – 1936</strong><b>Hilario</b><p>Fundó la empresa con un camión y mucho esfuerzo.</p></a>
+        <a class="etapa" href="#generacion-2"><small>Segunda generación</small><strong>1956 – 1989</strong><b>Enrique y María del Carmen Caamaño</b><p>Reconstruyeron la empresa desde cero.</p></a>
+        <a class="etapa" href="#generacion-3"><small>Tercera generación</small><strong>1989 – 2011</strong><b>Alberto, Quilis y María del Carmen</b><p>Los años del gran crecimiento.</p></a>
+        <a class="etapa" href="#generacion-4"><small>Cuarta generación</small><strong>2011 – hoy</strong><b>Alberto, Hilario y primos</b><p>Nueva base, camiones nuevos y flota en ampliación.</p></a>
       </div>
 
       <div class="bloque-foto">
@@ -105,7 +114,7 @@
           <figcaption>Camión Diamond T de Hilario Cameselle, 1930.</figcaption>
         </figure>
         <div>
-          <span class="antetitulo">1926 – 1936 · Primera generación</span>
+          <span class="antetitulo" id="generacion-1">1926 – 1936 · Primera generación</span>
           <h3>Los inicios · Hilario</h3>
           <p>Transportes Cameselle nació en 1926 de la mano de Hilario Cameselle Méndez, quien, con un solo camión, mucho esfuerzo y una firme voluntad de salir adelante, puso en marcha una empresa dedicada al transporte de mercancías desde Galicia a distintos puntos de España.</p>
           <p>En 1936, un trágico accidente le costó la vida, dejando atrás a sus hijos cuando todavía eran pequeños. Sin embargo, su espíritu emprendedor y el camino que había iniciado no quedaron en el olvido.</p>
@@ -118,12 +127,18 @@
           <figcaption>Camión Barreiros con el rótulo de Cameselle, 1964.</figcaption>
         </figure>
         <div>
-          <span class="antetitulo">1956 – 1989 · Segunda generación</span>
-          <h3>Enrique</h3>
+          <span class="antetitulo" id="generacion-2">1956 – 1989 · Segunda generación</span>
+          <h3>Enrique y María del Carmen Caamaño</h3>
           <p>Años más tarde, Enrique Cameselle, hijo mayor de Hilario, decidió recoger el testigo de su padre. En 1956 retomó la actividad de Transportes Cameselle, afrontando el reto de reconstruir la empresa prácticamente desde cero: la Guerra Civil había dejado atrás una dura realidad y los camiones de su padre habían sido requisados.</p>
           <p>Con trabajo constante, sacrificio e ilusión, consiguió recuperar la actividad. Los transportes nacionales constituían el grueso del negocio, incorporando progresivamente vehículos equipados con furgones frigoríficos para el transporte de mercancías a temperatura controlada.</p>
+          <p>A su lado estuvo desde el primer día su mujer, Doña María del Carmen Caamaño, que inició la empresa junto a Enrique y llevó toda la parte administrativa.</p>
         </div>
       </div>
+
+        <figure class="foto-ancha">
+          <img src="assets/img/historia-taller.jpg" alt="El primer taller de Transportes Cameselle" loading="lazy">
+          <figcaption>El primer taller de la empresa.</figcaption>
+        </figure>
 
       <div class="bloque-foto">
         <figure>
@@ -131,7 +146,7 @@
           <figcaption>Semirremolque frigorífico de Transportes Cameselle, S.L., con tractora Pegaso de 1988 conducida por Quilis.</figcaption>
         </figure>
         <div>
-          <span class="antetitulo">1989 – 2011 · Tercera generación</span>
+          <span class="antetitulo" id="generacion-3">1989 – 2011 · Tercera generación</span>
           <h3>Alberto, Quilis y María del Carmen</h3>
           <p>Alberto, Enrique «Quilis» y María del Carmen tomaron el relevo y dieron un nuevo impulso a la empresa, protagonizando una etapa de importante crecimiento y expansión: ampliaron la flota, abrieron nuevas rutas y dieron los primeros pasos más allá de las fronteras nacionales.</p>
           <p>En 2011, la empresa sufrió una pérdida irreparable con el fallecimiento de Quilis, hermano y socio, a los 52 años. Su recuerdo permanece vivo en cada kilómetro recorrido y en cada servicio que prestamos.</p>
@@ -144,7 +159,7 @@
           <figcaption>Dos tractoras Renault Magnum de Cameselle, noviembre de 2012.</figcaption>
         </figure>
         <div>
-          <span class="antetitulo">2011 – hoy · Cuarta generación</span>
+          <span class="antetitulo" id="generacion-4">2011 – hoy · Cuarta generación</span>
           <h3>Alberto, Hilario y primos</h3>
           <p>Hoy son Alberto, Hilario y sus primos quienes recogen el testigo, proyectando la empresa hacia el futuro sin perder la esencia de sus orígenes.</p>
           <p>Lo que comenzó como un pequeño proyecto de transporte desde Galicia es hoy una compañía especializada en transporte de mercancías a temperatura controlada, con flota propia y presencia en rutas nacionales e internacionales.</p>
@@ -164,7 +179,7 @@
 
   <section class="seccion clara">
     <div class="contenedor">
-      <span class="antetitulo">Compromiso con nuestro entorno</span>
+      <span class="antetitulo" id="comunidad">Compromiso con nuestro entorno</span>
       <h2>Parte de nuestra comunidad</h2>
       <p class="intro">Cameselle es una empresa familiar y se siente parte de su comunidad. Por eso apoyamos el deporte de base y patrocinamos a clubes como el Club Amegrove y el Club Baloncesto Meco: creemos en los valores que transmite el deporte, como el esfuerzo, el compañerismo y la constancia, los mismos que nos han traído hasta aquí.</p>
     </div>

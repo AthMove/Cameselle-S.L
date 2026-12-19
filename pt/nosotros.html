@@ -44,6 +44,15 @@
     </div>
   </section>
 
+  <nav class="subnav" aria-label="Nesta página">
+    <div class="contenedor">
+      <a href="#presentacion">Apresentação</a>
+      <a href="#valores">Missão e valores</a>
+      <a href="#historia">História</a>
+      <a href="#comunidad">Comunidade</a>
+    </div>
+  </nav>
+
   <section class="seccion">
     <div class="contenedor">
       <div class="bloque-foto">
@@ -51,7 +60,7 @@
           <img src="../assets/img/man-rias-baixas.jpg" alt="Trator MAN da Cameselle" loading="lazy">
         </figure>
         <div>
-          <span class="antetitulo">Apresentação</span>
+          <span class="antetitulo" id="presentacion">Apresentação</span>
           <h2>Obrigado a quem torna possível cada rota</h2>
           <p>Há um século, um camião e muita determinação deram origem à Cameselle. O que hoje somos deve-se às pessoas que tornaram possível cada rota: os motoristas que cuidam de cada carga na estrada, a equipa que planeia e coordena cada serviço, e todos os que, dia a dia, fazem com que a temperatura se mantenha exatamente onde deve.</p>
           <p>Graças a eles continuamos na estrada, por toda a Espanha e além-fronteiras. Obrigado também a quem confia em nós.</p>
@@ -63,7 +72,7 @@
 
   <section class="seccion clara">
     <div class="contenedor">
-      <span class="antetitulo">Missão e valores</span>
+      <span class="antetitulo" id="valores">Missão e valores</span>
       <h2>Transportar com proximidade e cuidado</h2>
       <p class="intro">A nossa missão é transportar mercadorias de temperatura controlada mantendo uma relação direta com cada cliente.</p>
     <div class="servicios-lista">
@@ -87,16 +96,16 @@
     </div>
   </section>
 
-  <section class="seccion">
+  <section class="seccion" id="historia">
     <div class="contenedor">
-      <span class="antetitulo">A nossa história</span>
+      <span class="antetitulo">História</span>
       <h2>Cem anos, quatro gerações</h2>
       <p class="intro">Uma etapa por cada geração que esteve ao volante da Cameselle.</p>
       <div class="linea-tiempo">
-        <div class="etapa"><small>Primeira geração</small><strong>1926 – 1936</strong><b>Hilario</b><p>Fundou a empresa com um camião e muito esforço.</p></div>
-        <div class="etapa"><small>Segunda geração</small><strong>1956 – 1989</strong><b>Enrique</b><p>O filho mais velho, que reconstruiu a empresa do zero.</p></div>
-        <div class="etapa"><small>Terceira geração</small><strong>1989 – 2011</strong><b>Alberto, Quilis e María del Carmen</b><p>Os anos do grande crescimento.</p></div>
-        <div class="etapa"><small>Quarta geração</small><strong>2011 – hoje</strong><b>Alberto, Hilario e primos</b><p>Nova base, camiões novos e frota em expansão.</p></div>
+        <a class="etapa" href="#generacion-1"><small>Primeira geração</small><strong>1926 – 1936</strong><b>Hilario</b><p>Fundou a empresa com um camião e muito esforço.</p></a>
+        <a class="etapa" href="#generacion-2"><small>Segunda geração</small><strong>1956 – 1989</strong><b>Enrique e María del Carmen Caamaño</b><p>Reconstruíram a empresa do zero.</p></a>
+        <a class="etapa" href="#generacion-3"><small>Terceira geração</small><strong>1989 – 2011</strong><b>Alberto, Quilis e María del Carmen</b><p>Os anos do grande crescimento.</p></a>
+        <a class="etapa" href="#generacion-4"><small>Quarta geração</small><strong>2011 – hoje</strong><b>Alberto, Hilario e primos</b><p>Nova base, camiões novos e frota em expansão.</p></a>
       </div>
 
       <div class="bloque-foto">
@@ -105,7 +114,7 @@
           <figcaption>Camião Diamond T de Hilario Cameselle, 1930.</figcaption>
         </figure>
         <div>
-          <span class="antetitulo">1926 – 1936 · Primeira geração</span>
+          <span class="antetitulo" id="generacion-1">1926 – 1936 · Primeira geração</span>
           <h3>Os inícios · Hilario</h3>
           <p>A Transportes Cameselle nasceu em 1926 pelas mãos de Hilario Cameselle Méndez, que, com um só camião, muito esforço e uma firme vontade de vencer, pôs em marcha uma empresa dedicada ao transporte de mercadorias da Galiza para vários pontos de Espanha.</p>
           <p>Em 1936, um trágico acidente custou-lhe a vida, deixando os filhos ainda pequenos. No entanto, o seu espírito empreendedor e o caminho que tinha iniciado não caíram no esquecimento.</p>
@@ -118,12 +127,18 @@
           <figcaption>Camião Barreiros com o letreiro da Cameselle, 1964.</figcaption>
         </figure>
         <div>
-          <span class="antetitulo">1956 – 1989 · Segunda geração</span>
-          <h3>Enrique</h3>
+          <span class="antetitulo" id="generacion-2">1956 – 1989 · Segunda geração</span>
+          <h3>Enrique e María del Carmen Caamaño</h3>
           <p>Anos mais tarde, Enrique Cameselle, filho mais velho de Hilario, decidiu pegar no testemunho do pai. Em 1956 retomou a atividade da Transportes Cameselle, enfrentando o desafio de reconstruir a empresa praticamente do zero: a Guerra Civil espanhola tinha deixado uma dura realidade e os camiões do pai tinham sido requisitados.</p>
           <p>Com trabalho constante, sacrifício e entusiasmo, conseguiu recuperar a atividade. O transporte nacional era o grosso do negócio, e foram-se incorporando veículos com caixas frigoríficas para o transporte de mercadorias de temperatura controlada.</p>
+          <p>Ao seu lado esteve desde o primeiro dia a sua mulher, Doña María del Carmen Caamaño, que iniciou a empresa juntamente com Enrique e assumiu toda a parte administrativa.</p>
         </div>
       </div>
+
+        <figure class="foto-ancha">
+          <img src="../assets/img/historia-taller.jpg" alt="A primeira oficina da Transportes Cameselle" loading="lazy">
+          <figcaption>A primeira oficina da empresa.</figcaption>
+        </figure>
 
       <div class="bloque-foto">
         <figure>
@@ -131,7 +146,7 @@
           <figcaption>Semirreboque frigorífico da Transportes Cameselle, S.L., com trator Pegaso de 1988 conduzido por Quilis.</figcaption>
         </figure>
         <div>
-          <span class="antetitulo">1989 – 2011 · Terceira geração</span>
+          <span class="antetitulo" id="generacion-3">1989 – 2011 · Terceira geração</span>
           <h3>Alberto, Quilis e María del Carmen</h3>
           <p>Alberto, Enrique «Quilis» e María del Carmen assumiram o testemunho e deram um novo impulso à empresa, protagonizando uma etapa de grande crescimento e expansão: ampliaram a frota, abriram novas rotas e deram os primeiros passos além-fronteiras.</p>
           <p>Em 2011, a empresa sofreu uma perda irreparável com o falecimento de Quilis, irmão e sócio, aos 52 anos. A sua memória permanece viva em cada quilómetro percorrido e em cada serviço que prestamos.</p>
@@ -144,7 +159,7 @@
           <figcaption>Dois tratores Renault Magnum da Cameselle, novembro de 2012.</figcaption>
         </figure>
         <div>
-          <span class="antetitulo">2011 – hoje · Quarta geração</span>
+          <span class="antetitulo" id="generacion-4">2011 – hoje · Quarta geração</span>
           <h3>Alberto, Hilario e primos</h3>
           <p>Hoje são Alberto, Hilario e os seus primos que pegam no testemunho, projetando a empresa para o futuro sem perder a essência das suas origens.</p>
           <p>O que começou como um pequeno projeto de transporte na Galiza é hoje uma empresa especializada no transporte de mercadorias de temperatura controlada, com frota própria e presença em rotas nacionais e internacionais.</p>
@@ -164,7 +179,7 @@
 
   <section class="seccion clara">
     <div class="contenedor">
-      <span class="antetitulo">Compromisso com a nossa comunidade</span>
+      <span class="antetitulo" id="comunidad">Compromisso com a nossa comunidade</span>
       <h2>Parte da nossa comunidade</h2>
       <p class="intro">A Cameselle é uma empresa familiar e sente-se parte da sua comunidade. Por isso apoiamos o desporto de base e patrocinamos clubes como o Club Amegrove e o Club Baloncesto Meco: acreditamos nos valores que o desporto transmite, como o esforço, o companheirismo e a persistência, os mesmos que nos trouxeram até aqui.</p>
     </div>
