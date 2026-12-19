@@ -694,3 +694,6 @@ html { scroll-behavior: smooth; }
   .desplegable summary { padding: 20px 24px; font-size: 21px; }
   .desplegable .form-presupuesto { padding: 0 24px 24px; }
 }
+.foto-media { max-width: 860px; margin: 64px auto 0; }
+.foto-media img { width: 100%; height: auto; border-radius: 6px; }
+.foto-media figcaption { font-size: 14px; color: var(--gris); margin-top: 10px; }
